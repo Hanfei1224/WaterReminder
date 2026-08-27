@@ -1,0 +1,36 @@
+appId: com.waterreminder.app
+productName: 喝一杯水
+directories:
+  output: ../installers
+  buildResources: build
+artifactName: "WaterReminder ${version}-setup.${ext}"
+
+files:
+  - dist
+  - dist-electron
+  - build/icon.ico
+  - build/icon.png
+
+win:
+  target:
+    - target: dir
+      arch:
+        - x64
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.ico
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  perMachine: false
+  allowElevation: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: 喝一杯水
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeaderIcon: build/icon.ico
+  deleteAppDataOnUninstall: false
+  runAfterFinish: true
