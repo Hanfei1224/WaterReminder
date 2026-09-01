@@ -1,10 +1,6 @@
 # 喝一杯水 (WaterReminder)
 
 <p align="center">
-  <img src="build/icon.png" width="96" height="96" alt="WaterReminder Logo" />
-</p>
-
-<p align="center">
   <strong>一款轻量优雅、原生亚克力磨砂质感的桌面定时喝水提醒工具</strong>
 </p>
 
@@ -30,7 +26,7 @@
 
 前往 [Releases 页面](https://github.com/Hanfei1224/WaterReminder/releases) 下载最新版本的安装包：
 
-- **Windows 安装包**：`WaterReminder 1.0.0-setup.exe`
+- **Windows 安装包**：`WaterReminder-Setup-1.0.0.exe`
 
 ---
 
@@ -58,9 +54,9 @@ npm run dev
 ### 4. 打包 Windows 安装程序
 
 ```bash
-npm run build:installer
+npm run build:inno
 ```
-打包输出路径位于 `release/` 目录下。
+打包输出路径位于 `installers/` 目录下（最新安装包将一并发到 Releases）。
 
 ---
 
